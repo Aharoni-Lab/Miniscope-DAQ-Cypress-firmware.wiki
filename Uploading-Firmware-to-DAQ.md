@@ -8,7 +8,7 @@ You will need to use the Cypress Control Center, included in the [Cypress SDK](h
 
 There are three 2-pin jumprs near the right center of the DAQ PCB. These are label K1, K2, and K3. Placing jumpers across K1 and K2 while leaving K3 empty will put the DAQ in a configuration that will allow us to upload new firmware to the EEPROM.
 
-![](img/JumperPosition.png)
+![](https://github.com/Aharoni-Lab/Miniscope-DAQ-Cypress-firmware/blob/master/img/JumperPosition.png)
 
 ### Step 2: Plug in the DAQ using a USB 3.0 cable.
 
