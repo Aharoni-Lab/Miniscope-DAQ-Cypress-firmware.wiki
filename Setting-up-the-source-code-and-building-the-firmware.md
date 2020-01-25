@@ -8,4 +8,4 @@ If however you want to built it yourself or make modifications, follow the follo
 2. Load the project in EZ USB Suite
 3. Make sure the "built settings" in the project include the -i2cconf in the elf2img.exe commands. Picture below for reference.
 
-![](img/Project_Prop_Build_Setting.PNG)
+![](https://github.com/Aharoni-Lab/Miniscope-DAQ-Cypress-firmware/blob/master/img/Project_Prop_Build_Setting.PNG)
