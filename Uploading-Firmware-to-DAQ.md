@@ -22,8 +22,9 @@ With the DAQ's jumpers configured correctly and the DAQ plugged in over USB, it 
 
 ![](https://github.com/Aharoni-Lab/Miniscope-DAQ-Cypress-firmware/blob/master/img/Control_Center.gif)
 
-* For use with the V4 Miniscope, you want to select "Minisceop_DAQ_V4_608X608_128K_EEPROM.img".
-* For use with the V3 Miniscope, you want to select "Minisceop_DAQ_V3_752x480_128K_EEPROM.img".
+* You will use the "128K_EEPROM.img" file if you have a v3.2 DAQ (or one with an EEPROM mounted into the 4 x 2 socket on the PCB).
+* You will use the "256K_EEPROM.img" file if you have a v3.3 DAQ or MiniDAQ (or any DAQ with a small surface mount EEPROM IC).
+
 
 ### Step 5: Wait about 10 seconds for the message at the bottom of the Cypress COntrol Center to say the the programming was successful
 
