@@ -7,6 +7,9 @@ The Minsicope DAQ Firmware has been rewritten to both support the new [Miniscope
 
 This firmware should work on all previously released Miniscope DAQ Boards and Boxes. Pre-built firmware .img files are located in this repository in the "Built_Firmware" folder. (More information can be found on the [Miniscope-v4 repository](https://github.com/Aharoni-Lab/Miniscope-v4).
 
+## Software requirements
+You must use at least version v0.171 of the [Miniscope DAQ Software](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software) for this new firmware to function properly.
+
 ## List of currently supported devices are:
 * V3 Miniscope 
   * Resolution: 752px X 480px
